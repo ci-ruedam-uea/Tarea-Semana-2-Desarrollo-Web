@@ -1,253 +1,655 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Centro de Capacitación Horizonte</title>
-  </head>
 
-  <body>
-    <!--ENCABEZADO INSTITUCIONAL-->
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO INSTITUCIONAL -->
     <header>
-      <h1>Centro de Capacitacion Horizonte</h1>
-
-      <p>Formando conocimientos, construyendo oportunidades.</p>
+        <h1>Centro de Capacitación Horizonte</h1>
+        <p>Formando conocimientos, construyendo oportunidades.</p>
     </header>
+
     <!-- MENÚ DE NAVEGACIÓN -->
-    <nav>
-      <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#quienes-somos">Quiénes Somos</a></li>
-        <li><a href="#cursos">Cursos</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-horizonte">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#inicio">
+                Horizonte
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Mostrar menú">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#cursos">Cursos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
     </nav>
+
     <!-- CONTENIDO PRINCIPAL -->
     <main>
-      <!-- SECCIÓN INICIO -->
-      <section id="inicio">
-        <h2>Bienvenidos al Centro de Capacitación Horizonte</h2>
 
-        <p>
-          Somos una institución dedicada a brindar oportunidades de formación y
-          capacitación mediante programas educativos orientados al desarrollo de
-          conocimientos y habilidades para el crecimiento personal y
-          profesional.
-        </p>
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="hero-horizonte">
 
-        <p>
-          Nuestro propósito es ofrecer espacios de aprendizaje que permitan a
-          las personas fortalecer sus competencias y prepararse para los
-          desafíos del mundo actual.
-        </p>
-      </section>
-      <!-- SECCIÓN QUIÉNES SOMOS -->
-      <section id="quienes-somos">
-        <h2>¿Quiénes Somos?</h2>
+            <div class="container">
 
-        <article>
-          <h3>Conoce nuestra institución</h3>
+                <div class="row align-items-center">
 
-          <p>
-            El Centro de Capacitación Horizonte es una institución orientada a
-            brindar oportunidades de formación y capacitación para personas
-            interesadas en fortalecer sus conocimientos y desarrollar nuevas
-            habilidades. Nuestro propósito es contribuir al crecimiento personal
-            y profesional mediante programas educativos que respondan a las
-            necesidades actuales de la sociedad y del entorno laboral.
-          </p>
+                    <div class="col-lg-8">
 
-          <p>
-            Nos enfocamos en promover una educación accesible, práctica y de
-            calidad, proporcionando espacios de aprendizaje donde los
-            participantes puedan adquirir conocimientos útiles para su
-            desarrollo. Buscamos fomentar valores como la responsabilidad, el
-            compromiso, la perseverancia y el aprendizaje continuo.
-          </p>
+                        <span class="badge text-bg-primary mb-3">
+                            Formación y aprendizaje
+                        </span>
 
-          <p>
-            Nuestra visión es convertirnos en un centro de capacitación
-            reconocido por su compromiso con la educación y la formación de
-            personas competentes. Trabajamos con el objetivo de generar
-            oportunidades que permitan a nuestros estudiantes alcanzar sus
-            metas, mejorar sus capacidades y enfrentar nuevos desafíos
-            profesionales.
-          </p>
-        </article>
-        <img
-          src="imagenes/institucional.png"
-          alt="Estudiantes participando en una actividad de capacitación"
-        />
-      </section>
-      <!-- SECCIÓN DE CURSOS -->
-      <section id="cursos">
-        <h2>Nuestra Oferta Académica</h2>
+                        <h2 class="display-5 fw-bold">
+                            Bienvenidos al Centro de Capacitación Horizonte
+                        </h2>
 
-        <p>
-          En el Centro de Capacitación Horizonte ofrecemos diferentes programas
-          de formación orientados al desarrollo de habilidades personales y
-          profesionales.
-        </p>
+                        <p class="lead">
+                            Somos una institución dedicada a brindar oportunidades
+                            de formación y capacitación mediante programas educativos
+                            orientados al desarrollo de conocimientos y habilidades
+                            para el crecimiento personal y profesional.
+                        </p>
 
-        <article>
-          <h3>Cursos de Tecnología</h3>
+                        <p>
+                            Nuestro propósito es ofrecer espacios de aprendizaje
+                            que permitan a las personas fortalecer sus competencias
+                            y prepararse para los desafíos del mundo actual.
+                        </p>
 
-          <ul>
-            <li>Computación básica y herramientas ofimáticas.</li>
-            <li>Introducción a la programación.</li>
-            <li>Desarrollo de páginas web con HTML5.</li>
-            <li>Fundamentos de bases de datos.</li>
-          </ul>
-        </article>
+                        <a href="#cursos" class="btn btn-primary btn-lg me-2">
+                            Explorar cursos
+                        </a>
 
-        <article>
-          <h3>Cursos Administrativos</h3>
+                        <a href="#contacto" class="btn btn-outline-primary btn-lg">
+                            Contáctanos
+                        </a>
 
-          <ul>
-            <li>Administración de empresas.</li>
-            <li>Gestión del talento humano.</li>
-            <li>Contabilidad básica.</li>
-            <li>Atención y servicio al cliente.</li>
-          </ul>
-        </article>
+                    </div>
 
-        <article>
-          <h3>Cursos de Desarrollo Profesional</h3>
+                </div>
 
-          <ul>
-            <li>Liderazgo y trabajo en equipo.</li>
-            <li>Comunicación efectiva.</li>
-            <li>Emprendimiento y negocios.</li>
-            <li>Desarrollo de habilidades profesionales.</li>
-          </ul>
-        </article>
-      </section>
-      <!-- INFORMACIÓN COMPLEMENTARIA -->
-      <aside>
-        <h2>Información de Interés</h2>
+            </div>
 
-        <article>
-          <h3>Horarios de Atención</h3>
+        </section>
 
-          <p>Lunes a viernes: 08:00 a 17:00.</p>
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="quienes-horizonte">
 
-          <p>Sábados: 08:00 a 12:00.</p>
-        </article>
+            <div class="container">
 
-        <article>
-          <h3>Promociones para Estudiantes</h3>
+                <div class="row align-items-center g-4">
 
-          <p>
-            Consulta nuestras promociones y beneficios disponibles para nuevos
-            estudiantes.
-          </p>
-        </article>
+                    <!-- INFORMACIÓN INSTITUCIONAL -->
+                    <div class="col-lg-6">
 
-        <article>
-          <h3>Beneficios de Capacitarte</h3>
+                        <span class="badge text-bg-primary mb-3">
+                            Nuestra institución
+                        </span>
 
-          <ul>
-            <li>Adquirir nuevos conocimientos.</li>
-            <li>Fortalecer tus habilidades profesionales.</li>
-            <li>Mejorar tus oportunidades laborales.</li>
-            <li>Impulsar tu crecimiento personal.</li>
-          </ul>
-        </article>
-      </aside>
-      <!-- SECCIÓN DE CONTACTO -->
-      <section id="contacto">
-        <h2>Contáctanos</h2>
+                        <h2>¿Quiénes Somos?</h2>
 
-        <p>
-          Si deseas obtener más información sobre nuestros cursos, programas de
-          capacitación o procesos de inscripción, puedes comunicarte con
-          nosotros mediante los siguientes medios:
-        </p>
+                        <h3>Conoce nuestra institución</h3>
 
-        <article>
-          <h3>Información de Contacto</h3>
+                        <p>
+                            El Centro de Capacitación Horizonte es una institución
+                            orientada a brindar oportunidades de formación y
+                            capacitación para personas interesadas en fortalecer
+                            sus conocimientos y desarrollar nuevas habilidades.
+                        </p>
 
-          <p>
-            Correo electrónico:
-            <a href="mailto:info@horizonte.edu.ec"> info@horizonte.edu.ec </a>
-          </p>
+                        <p>
+                            Nuestro propósito es contribuir al crecimiento personal
+                            y profesional mediante programas educativos que respondan
+                            a las necesidades actuales de la sociedad y del entorno
+                            laboral.
+                        </p>
 
-          <p>
-            Teléfono:
-            <a href="tel:+593991234567"> +593 99 123 4567 </a>
-          </p>
+                        <p>
+                            Nos enfocamos en promover una educación accesible,
+                            práctica y de calidad, proporcionando espacios de
+                            aprendizaje donde los participantes puedan adquirir
+                            conocimientos útiles para su desarrollo.
+                        </p>
 
-          <p>Dirección: Quito, Ecuador.</p>
-        </article>
+                        <a href="#cursos" class="btn btn-primary">
+                            Conoce nuestros cursos
+                        </a>
 
-        <article>
-          <h3>Síguenos en nuestras redes sociales</h3>
+                    </div>
 
-          <ul>
-            <li>
-              <a href="https://www.facebook.com/" target="_blank"> Facebook </a>
-            </li>
+                    <!-- IMAGEN INSTITUCIONAL -->
+                    <div class="col-lg-6">
 
-            <li>
-              <a href="https://www.instagram.com/" target="_blank">
-                Instagram
-              </a>
-            </li>
+                        <img
+                            src="imagenes/institucional.png"
+                            alt="Estudiantes participando en una capacitación"
+                            class="img-fluid rounded-4 shadow"
+                        >
 
-            <li>
-              <a href="https://www.youtube.com/" target="_blank"> YouTube </a>
-            </li>
-          </ul>
-        </article>
-      </section>
-      <!-- SECCIÓN DE VIDEO INSTITUCIONAL -->
-      <section id="video">
-        <h2>La importancia de la capacitación</h2>
+                    </div>
 
-        <p>
-          La capacitación continua permite desarrollar nuevas habilidades,
-          fortalecer los conocimientos y mejorar las oportunidades de
-          crecimiento personal y profesional. En el Centro de Capacitación
-          Horizonte promovemos el aprendizaje como una herramienta para
-          construir un mejor futuro.
-        </p>
+                </div>
 
-        <h3>Video educativo</h3>
+            </div>
 
-        <iframe
-          width="560"
-          height="315"
-          src="https://www.youtube.com/embed/-eI-0gelKr0?si=RInvthclqQIVpqvE"
-          title="YouTube video player"
-          frameborder="0"
-          allow="
-            accelerometer;
-            autoplay;
-            clipboard-write;
-            encrypted-media;
-            gyroscope;
-            picture-in-picture;
-            web-share;
-          "
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        >
-        </iframe>
-      </section>
+        </section>
+
+        <!-- SECCIÓN DE CURSOS Y SERVICIOS -->
+        <section id="cursos" class="cursos-horizonte">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="badge text-bg-primary mb-3">
+                        Nuestra oferta académica
+                    </span>
+
+                    <h2>Nuestros Cursos</h2>
+
+                    <p class="text-secondary">
+                        Descubre nuestros programas de formación diseñados
+                        para fortalecer tus conocimientos y desarrollar
+                        nuevas habilidades profesionales.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- TARJETA DE TECNOLOGÍA -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <div class="card-body">
+
+                                <h3 class="card-title">
+                                    Cursos de Tecnología
+                                </h3>
+
+                                <p class="card-text">
+                                    Aprende herramientas digitales y desarrolla
+                                    competencias tecnológicas para el mundo actual.
+                                </p>
+
+                                <ul>
+                                    <li>Computación básica y ofimática.</li>
+                                    <li>Introducción a la programación.</li>
+                                    <li>Desarrollo web con HTML5.</li>
+                                    <li>Fundamentos de bases de datos.</li>
+                                </ul>
+
+                                <a href="#contacto" class="btn btn-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TARJETA ADMINISTRATIVA -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <div class="card-body">
+
+                                <h3 class="card-title">
+                                    Cursos Administrativos
+                                </h3>
+
+                                <p class="card-text">
+                                    Fortalece tus conocimientos en gestión,
+                                    administración y organización empresarial.
+                                </p>
+
+                                <ul>
+                                    <li>Administración de empresas.</li>
+                                    <li>Gestión del talento humano.</li>
+                                    <li>Contabilidad básica.</li>
+                                    <li>Atención y servicio al cliente.</li>
+                                </ul>
+
+                                <a href="#contacto" class="btn btn-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TARJETA DESARROLLO PROFESIONAL -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card h-100 shadow-sm">
+
+                            <div class="card-body">
+
+                                <h3 class="card-title">
+                                    Desarrollo Profesional
+                                </h3>
+
+                                <p class="card-text">
+                                    Desarrolla habilidades personales y profesionales
+                                    que impulsen tu crecimiento laboral.
+                                </p>
+
+                                <ul>
+                                    <li>Liderazgo y trabajo en equipo.</li>
+                                    <li>Comunicación efectiva.</li>
+                                    <li>Emprendimiento y negocios.</li>
+                                    <li>Habilidades profesionales.</li>
+                                </ul>
+
+                                <a href="#contacto" class="btn btn-primary">
+                                    Más información
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+        <aside id="servicios" class="informacion-horizonte">
+
+            <div class="container">
+
+                <div class="text-center mb-4">
+
+                    <h2>Información de Interés</h2>
+
+                    <p>
+                        Conoce más sobre nuestros horarios, promociones
+                        y beneficios de capacitación.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+
+                        <article class="info-card">
+
+                            <h3>Horarios de Atención</h3>
+
+                            <p>Lunes a viernes: 08:00 a 17:00.</p>
+
+                            <p>Sábados: 08:00 a 12:00.</p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="info-card">
+
+                            <h3>Promociones para Estudiantes</h3>
+
+                            <p>
+                                Consulta nuestras promociones y beneficios
+                                disponibles para nuevos estudiantes.
+                            </p>
+
+                        </article>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <article class="info-card">
+
+                            <h3>Beneficios de Capacitarte</h3>
+
+                            <ul>
+                                <li>Adquirir nuevos conocimientos.</li>
+                                <li>Fortalecer tus habilidades profesionales.</li>
+                                <li>Mejorar tus oportunidades laborales.</li>
+                                <li>Impulsar tu crecimiento personal.</li>
+                            </ul>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- SECCIÓN DE CONTACTO -->
+        <section id="contacto" class="contacto-horizonte">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+
+                    <span class="badge text-bg-primary mb-3">
+                        Estamos para ayudarte
+                    </span>
+
+                    <h2>Contáctanos</h2>
+
+                    <p>
+                        Si deseas obtener información sobre nuestros cursos,
+                        programas de capacitación o procesos de inscripción,
+                        completa el siguiente formulario.
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+                    <!-- INFORMACIÓN DE CONTACTO -->
+                    <div class="col-lg-5">
+
+                        <h3>Información de Contacto</h3>
+
+                        <p>
+                            <strong>Correo electrónico:</strong><br>
+
+                            <a href="mailto:info@horizonte.edu.ec">
+                                info@horizonte.edu.ec
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Teléfono:</strong><br>
+
+                            <a href="tel:+593991234567">
+                                +593 99 123 4567
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Dirección:</strong><br>
+                            Quito, Ecuador.
+                        </p>
+
+                        <h3 class="mt-4">Nuestras redes sociales</h3>
+
+                        <div class="d-flex flex-wrap gap-2">
+
+                            <a href="https://www.facebook.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-outline-primary">
+                                Facebook
+                            </a>
+
+                            <a href="https://www.instagram.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-outline-primary">
+                                Instagram
+                            </a>
+
+                            <a href="https://www.youtube.com/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-outline-primary">
+                                YouTube
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FORMULARIO DE CONTACTO -->
+                    <div class="col-lg-7">
+
+                        <div class="card shadow-sm border-0">
+
+                            <div class="card-body p-4">
+
+                                <h3 class="mb-4">
+                                    Envíanos tu consulta
+                                </h3>
+
+                                <form>
+
+                                    <div class="mb-3">
+
+                                        <label for="nombre" class="form-label">
+                                            Nombre completo
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="nombre"
+                                            name="nombre"
+                                            placeholder="Escribe tu nombre"
+                                            required
+                                        >
+
+                                    </div>
+
+                                    <div class="mb-3">
+
+                                        <label for="correo" class="form-label">
+                                            Correo electrónico
+                                        </label>
+
+                                        <input
+                                            type="email"
+                                            class="form-control"
+                                            id="correo"
+                                            name="correo"
+                                            placeholder="ejemplo@correo.com"
+                                            required
+                                        >
+
+                                    </div>
+
+                                    <div class="mb-3">
+
+                                        <label for="asunto" class="form-label">
+                                            Asunto
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            class="form-control"
+                                            id="asunto"
+                                            name="asunto"
+                                            placeholder="Motivo de tu consulta"
+                                            required
+                                        >
+
+                                    </div>
+
+                                    <div class="mb-3">
+
+                                        <label for="mensaje" class="form-label">
+                                            Mensaje
+                                        </label>
+
+                                        <textarea
+                                            class="form-control"
+                                            id="mensaje"
+                                            name="mensaje"
+                                            rows="5"
+                                            placeholder="Escribe tu mensaje"
+                                            required
+                                        ></textarea>
+
+                                    </div>
+
+                                    <button
+                                        type="submit"
+                                        class="btn btn-primary w-100">
+
+                                        Enviar mensaje
+
+                                    </button>
+
+                                </form>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECCIÓN DE VIDEO INSTITUCIONAL -->
+        <section id="video" class="video-horizonte">
+
+            <div class="container">
+
+                <div class="text-center mb-4">
+
+                    <span class="badge text-bg-primary mb-3">
+                        Aprende con nosotros
+                    </span>
+
+                    <h2>La importancia de la capacitación</h2>
+
+                    <p>
+                        La capacitación continua permite desarrollar nuevas
+                        habilidades, fortalecer los conocimientos y mejorar
+                        las oportunidades de crecimiento personal y profesional.
+                    </p>
+
+                </div>
+
+                <!-- CONTENEDOR RESPONSIVO DEL VIDEO -->
+                <div class="video-contenedor">
+
+                    <iframe
+                        src="https://www.youtube.com/embed/-eI-0gelKr0"
+                        title="Video educativo sobre capacitación"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
+
     <!-- PIE DE PÁGINA -->
-    <footer>
-      <h3>Centro de Capacitación Horizonte</h3>
+    <footer class="footer-horizonte">
 
-      <p>Formando conocimientos, construyendo oportunidades.</p>
+        <div class="container">
 
-      <p>Desarrollado por: Christopher Rueda</p>
+            <div class="row text-center text-md-start">
 
-      <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+                <div class="col-md-6 mb-3">
 
-      <p>Año: 2026</p>
+                    <h3>Centro de Capacitación Horizonte</h3>
 
-      <p>Todos los derechos reservados.</p>
+                    <p>
+                        Formando conocimientos, construyendo oportunidades.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <h4>Información académica</h4>
+
+                    <p>Desarrollado por: Christopher Rueda</p>
+
+                    <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+
+                    <p>Año: 2026</p>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="text-center mb-0">
+                © 2026 Centro de Capacitación Horizonte.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
     </footer>
-  </body>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
 </html>

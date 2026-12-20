@@ -1,0 +1,488 @@
+/* =========================================
+   1. ESTILOS GENERALES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    line-height: 1.3;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================================
+   2. ENCABEZADO INSTITUCIONAL
+========================================= */
+
+header {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   3. MENÚ DE NAVEGACIÓN
+========================================= */
+
+.navbar-horizonte {
+    background-color: #0b2545;
+}
+
+.navbar-horizonte .navbar-brand {
+    color: white;
+    font-size: 1.4rem;
+}
+
+.navbar-horizonte .navbar-brand:hover {
+    color: #70c1ff;
+}
+
+.navbar-horizonte .nav-link {
+    color: white;
+    font-weight: 500;
+    padding: 12px 16px;
+    transition: color 0.3s ease;
+}
+
+.navbar-horizonte .nav-link:hover,
+.navbar-horizonte .nav-link:focus {
+    color: #70c1ff;
+}
+
+/* =========================================
+   4. CONTENIDO PRINCIPAL
+========================================= */
+
+main {
+    width: 100%;
+}
+
+section h2 {
+    color: #12345a;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    color: #1769aa;
+    margin-bottom: 15px;
+}
+
+/* =========================================
+   5. SECCIÓN INICIO
+========================================= */
+
+.hero-horizonte {
+    background: linear-gradient(135deg, #eaf3fc, #ffffff);
+    padding: 90px 0;
+}
+
+.hero-horizonte h2 {
+    color: #12345a;
+    line-height: 1.3;
+}
+
+.hero-horizonte p {
+    color: #46566a;
+    font-size: 1.05rem;
+}
+
+.hero-horizonte .btn {
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* =========================================
+   6. SECCIÓN QUIÉNES SOMOS
+========================================= */
+
+.quienes-horizonte {
+    background-color: #ffffff;
+    padding: 70px 0;
+}
+
+.quienes-horizonte h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.quienes-horizonte h3 {
+    font-size: 1.3rem;
+}
+
+.quienes-horizonte p {
+    text-align: justify;
+    color: #526174;
+    margin-bottom: 15px;
+}
+
+.quienes-horizonte img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.quienes-horizonte img:hover {
+    transform: scale(1.02);
+}
+
+/* =========================================
+   7. TARJETAS DE CURSOS
+========================================= */
+
+.cursos-horizonte {
+    background-color: #f4f7fb;
+    padding: 70px 0;
+}
+
+.cursos-horizonte .card {
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cursos-horizonte .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(18, 52, 90, 0.15);
+}
+
+.cursos-horizonte .card-body {
+    padding: 30px;
+}
+
+.cursos-horizonte .card-title {
+    color: #12345a;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.cursos-horizonte .card-text {
+    color: #526174;
+}
+
+.cursos-horizonte ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.cursos-horizonte li {
+    margin-bottom: 8px;
+}
+
+.cursos-horizonte .btn {
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* =========================================
+   8. INFORMACIÓN COMPLEMENTARIA
+========================================= */
+
+.informacion-horizonte {
+    background-color: #e3edf7;
+    padding: 50px 0;
+}
+
+.informacion-horizonte h2 {
+    color: #12345a;
+    margin-bottom: 15px;
+}
+
+.informacion-horizonte h3 {
+    color: #1769aa;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.informacion-horizonte p,
+.informacion-horizonte li {
+    color: #526174;
+}
+
+.info-card {
+    background-color: white;
+    height: 100%;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(18, 52, 90, 0.08);
+}
+
+.info-card ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.info-card li {
+    margin-bottom: 8px;
+}
+
+/* =========================================
+   9. SECCIÓN DE CONTACTO
+========================================= */
+
+.contacto-horizonte {
+    background-color: #ffffff;
+    padding: 70px 0;
+}
+
+.contacto-horizonte h2 {
+    color: #12345a;
+}
+
+.contacto-horizonte h3 {
+    color: #12345a;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.contacto-horizonte p {
+    color: #526174;
+    margin-bottom: 20px;
+}
+
+.contacto-horizonte a {
+    text-decoration: none;
+}
+
+.contacto-horizonte .card {
+    border-radius: 15px;
+}
+
+.contacto-horizonte .form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.contacto-horizonte .form-control:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 0.2rem rgba(23, 105, 170, 0.15);
+}
+
+.contacto-horizonte button {
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* =========================================
+   10. VIDEO INSTITUCIONAL
+========================================= */
+
+.video-horizonte {
+    background-color: #eaf3fc;
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.video-horizonte h2 {
+    color: #12345a;
+}
+
+.video-horizonte p {
+    color: #526174;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* CONTENEDOR RESPONSIVO DEL VIDEO */
+
+.video-contenedor {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(18, 52, 90, 0.15);
+}
+
+.video-contenedor iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* =========================================
+   11. PIE DE PÁGINA
+========================================= */
+
+.footer-horizonte {
+    background-color: #0b2545;
+    color: white;
+    padding: 45px 0 25px;
+}
+
+.footer-horizonte h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.footer-horizonte h4 {
+    font-size: 1.1rem;
+}
+
+.footer-horizonte p {
+    color: #dce8f5;
+    margin-bottom: 8px;
+}
+
+.footer-horizonte hr {
+    border-color: #ffffff;
+    opacity: 0.3;
+}
+
+/* =========================================
+   12. TABLETS
+========================================= */
+
+@media (max-width: 991px) {
+
+    .hero-horizonte {
+        padding: 65px 0;
+    }
+
+    .quienes-horizonte,
+    .cursos-horizonte,
+    .contacto-horizonte,
+    .video-horizonte {
+        padding: 55px 0;
+    }
+
+    .cursos-horizonte .card-body {
+        padding: 25px;
+    }
+
+}
+
+/* =========================================
+   13. CELULARES
+========================================= */
+
+@media (max-width: 576px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    .hero-horizonte {
+        padding: 45px 15px;
+    }
+
+    .hero-horizonte h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero-horizonte p {
+        font-size: 0.95rem;
+    }
+
+    .hero-horizonte .btn {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    .quienes-horizonte,
+    .cursos-horizonte,
+    .contacto-horizonte,
+    .video-horizonte {
+        padding: 45px 15px;
+    }
+
+    .quienes-horizonte h2,
+    .video-horizonte h2 {
+        font-size: 1.6rem;
+    }
+
+    .quienes-horizonte p {
+        text-align: left;
+    }
+
+    .cursos-horizonte .card-body {
+        padding: 20px;
+    }
+
+    .contacto-horizonte .card-body {
+        padding: 20px !important;
+    }
+
+    .informacion-horizonte {
+        padding: 40px 15px;
+    }
+
+    .info-card {
+        padding: 20px;
+    }
+
+    .video-contenedor {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 10px;
+    }
+
+    .footer-horizonte {
+        padding: 30px 15px 20px;
+        text-align: center;
+    }
+
+    .footer-horizonte h3 {
+        font-size: 1.2rem;
+    }
+
+    .footer-horizonte h4 {
+        margin-top: 15px;
+    }
+
+    .footer-horizonte p {
+        font-size: 0.9rem;
+    }
+
+}
